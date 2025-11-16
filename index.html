@@ -4,15 +4,24 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Halaman Profil Bandung</title>
-    <style></style>
+    <!-- CSS -->
+    <link rel="stylesheet" type="" href="assets/style/style.css">
+
+    <!-- Font --> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
   </head>
   <body>
     <header>
-      <h1>Bandung</h1>
-      <p>
-        Kota metropolitan terbesar di Provinsi Jawa Barat, sekaligus menjadi ibu
-        kota provinsi tersebut.
-      </p>
+      <div class="jumbotron">  
+        <h1>Bandung</h1>
+        <p>
+          Kota metropolitan terbesar di Provinsi Jawa Barat, sekaligus menjadi ibu
+          kota provinsi tersebut.
+        </p>
+      </div>
 
       <nav>
         <ul>
@@ -21,13 +30,14 @@
           <li><a href="#wisata">Wisata</a></li>
         </ul>
       </nav>
+      
     </header>
 
     <main>
       <div id="content">
-        <article id="sejarah">
+        <article id="sejarah" class="card">
           <h2>Sejarah</h2>
-          <img src="assets/image/history.jpg" alt="sejarah" />
+          <img src="assets/image/history.jpg" alt="sejarah" class="featured-image" />
           <p>
             Kata Bandung berasal dari kata bendung atau bendungan karena
             terbendungnya sungai Citarum oleh lava Gunung Tangkuban Parahu yang
@@ -39,7 +49,7 @@
             kedudukan kabupaten yang baru untuk menggantikan ibu kota yang lama
             di Dayeuhkolot.
           </p>
-             
+
           <p>
             Berdasarkan filosofi Sunda, kata Bandung juga berasal dari kalimat
             Nga-Bandung-an Banda Indung, yang merupakan kalimat sakral dan luhur
@@ -51,9 +61,9 @@
           </p>
         </article>
 
-        <article id="geografis">
+        <article id="geografis" class="card">
           <h2>Geografis</h2>
-          <img src="assets/image/geografis.jpg" alt="geografis" />
+          <img src="assets/image/geografis.jpg" alt="geografis" class="featured-image" />
           <p>
             Kota Bandung dikelilingi oleh pegunungan, sehingga bentuk morfologi
             wilayahnya bagaikan sebuah mangkok raksasa, secara geografis kota
@@ -63,7 +73,7 @@
             permukaan laut dan sebelah selatan merupakan kawasan rendah dengan
             ketinggian 675 meter di atas permukaan laut.
           </p>
-             
+          
           <p>
             Kota Bandung dialiri dua sungai utama, yaitu Sungai Cikapundung dan
             Sungai Citarum beserta anak-anak sungainya yang pada umumnya
@@ -73,7 +83,7 @@
           </p>
         </article>
 
-        <article id="wisata">
+        <article id="wisata" class="card">
           <h2>Wisata</h2>
           <p>
             Sejak dibukanya Jalan Tol Cipularang, kota Bandung telah menjadi
@@ -85,7 +95,7 @@
 
           <section>
             <h3>Farm House Lembang</h3>
-            <img src="assets/image/farm-house.jpg" alt="farm-house" />
+            <img src="assets/image/farm-house.jpg" alt="farm-house" class="featured-image" />
             <p>
               Berada di jalur utama Bandung-Lembang, Farm House menjadi objek
               wisata yang tidak pernah sepi pengunjung. Selain karena letaknya
@@ -96,7 +106,7 @@
 
           <section>
             <h3>Observatorium Bosscha</h3>
-            <img src="assets/image/bosscha.jpg" alt="observatorium-bosscha" />
+            <img src="assets/image/bosscha.jpg" alt="observatorium-bosscha" class="featured-image" />
             <p>
               Memiliki beberapa teleskop, antara lain, Refraktor Ganda Zeiss,
               Schmidt Bimasakti, Refraktor Bamberg, Cassegrain GOTO, dan
@@ -114,7 +124,7 @@
       </div>
 
       <aside>
-        <article>
+        <article class="profile card">
           <header>
             <h2>Kota Bandung</h2>
             <p>Kota Kembang Paris van Java</p>
@@ -138,10 +148,10 @@
                 <td>167.67 km2</td>
               </tr>
               <tr>
-                <th>Bahasa Daerah/th>
+                <th>Bahasa Daerah</th>
                 <td>Sunda</td>
               </tr>
-                <th>Kode Telepon/th>
+                <th>Kode Telepon</th>
                 <td>+62 22<td>
               </tr>
             </table>
